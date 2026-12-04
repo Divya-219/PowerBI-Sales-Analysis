@@ -1,31 +1,52 @@
-## Sales Analysis Dashboard | Power BI
-# Project Overview
 
-This personal project explores how sales data can be transformed into meaningful business insights using Microsoft Power BI.
-# Objectives
+# Sales Performance Dashboard
 
-    Analyze sales performance by product and region.
-    Track sales trends over time.
-    Calculate key performance indicators (KPIs).
-    Practise data cleaning, visualization, and reporting.
+## Project Overview
 
-# Tools & Technologies
+This is a personal Business Intelligence project developed using Excel, and Power BI.
 
-    Microsoft Power BI Desktop
-    Microsoft Excel
-    Power Query
-    DAX
+The purpose of this project is to analyse sales data, understand business performance, and present useful insights through interactive dashboards.
 
-# Project Status
+## Tools and Technologies
 
-In progress — learning Power BI and developing the dashboard step by step.
+- Microsoft Excel
+- Power Query
+- Power BI
+- DAX
 
-# Dataset
+## Project Workflow
 
-Sample sales data created for learning and portfolio demonstration. The data is fictional and does not represent actual company performance.
+1. Prepared sales and product data in Excel.
+2. Cleaned and transformed data using Power Query.
+3. Connected the tables using Primary Key and Foreign Key relationships.
+4. Built interactive reports in Power BI.
 
-# Planned Deliverables
+## Dashboard Features
 
-    Power BI report (.pbix)
-    Dashboard screenshots
+- Four KPI cards
+- Product and Region slicers
+- Monthly Sales Trend
+- Sales by Region
+- Sales by Product
+- Interactive filtering
+
+
+## Project Folder Structure
+
+- Excel – Source data
+- PowerBI – Power BI report
+- Screenshots – Dashboard screenshots
+- Video – Dashboard demonstration
+
+## What I Learned
+
+- Data cleaning and transformation
+- Data analysis and validation
+- Power BI dashboard development
+- Presenting business insights
+
+## Project Type
+
+Personal Learning Project
+
    
